@@ -1,1 +1,1 @@
-# Supermarket-Sales-Analysis-Dashboard--vers2.0
+Save approved dashboard screenshots here after running the app.
